@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "retopoforge"
+version = "0.1.0"
+name = "RetopoForge"
+tagline = "Post-Sculpt Auto-Retopology & Guide Curves Toolkit for Blender 5.0+"
+maintainer = "RetopoForge"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:MIT",
+]
