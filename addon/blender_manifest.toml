@@ -1,9 +1,9 @@
 schema_version = "1.0.0"
 
 id = "retopoforge"
-version = "0.1.0"
+version = "0.2.0"
 name = "RetopoForge"
-tagline = "Post-Sculpt Auto-Retopology & Guide Curves Toolkit for Blender 5.0+"
+tagline = "1-Click Auto-Retopology and PBR Texture Baking for Blender 5"
 maintainer = "RetopoForge"
 type = "add-on"
 
